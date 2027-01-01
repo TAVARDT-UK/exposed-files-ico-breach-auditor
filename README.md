@@ -103,4 +103,4 @@ No. It only executes 12 read-only HTTP GET checks on standard misconfiguration r
 
 Distributed under the MIT Licence. See [LICENSE](LICENSE).
 
-© 2026 TAVARDT.
+© 2027 TAVARDT.
